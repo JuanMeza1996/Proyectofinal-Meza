@@ -1,0 +1,65 @@
+[
+  {
+    "id": "torta-matilda",
+    "nombre": "Torta Matilda",
+    "categoria": "dulce",
+    "precio": 18000,
+    "stock": 8
+  },
+  {
+    "id": "brownies",
+    "nombre": "Brownies x6",
+    "categoria": "dulce",
+    "precio": 7500,
+    "stock": 20
+  },
+  {
+    "id": "lemon-pie",
+    "nombre": "Lemon Pie",
+    "categoria": "dulce",
+    "precio": 14900,
+    "stock": 7
+  },
+  {
+    "id": "sandwich-miga",
+    "nombre": "Sándwich de Miga x12",
+    "categoria": "salado",
+    "precio": 9200,
+    "stock": 14
+  },
+  {
+    "id": "chips-queso",
+    "nombre": "Chips de Queso",
+    "categoria": "salado",
+    "precio": 4200,
+    "stock": 30
+  },
+  {
+    "id": "empanadas-mixtas",
+    "nombre": "Empanadas Mixtas x12",
+    "categoria": "salado",
+    "precio": 16500,
+    "stock": 18
+  },
+  {
+    "id": "tarta-verdura",
+    "nombre": "Tarta de Verdura",
+    "categoria": "agridulce",
+    "precio": 9800,
+    "stock": 10
+  },
+  {
+    "id": "mini-tartas-jyq",
+    "nombre": "Mini Tartas Jamón y Queso",
+    "categoria": "agridulce",
+    "precio": 8900,
+    "stock": 12
+  },
+  {
+    "id": "croissant-queso-miel",
+    "nombre": "Croissants Queso y Miel",
+    "categoria": "agridulce",
+    "precio": 9700,
+    "stock": 10
+  }
+]
